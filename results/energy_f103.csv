@@ -1,0 +1,15 @@
+# STM32F103 Maple board, -Os, 8 MHz crystal through the PLL, XKCP SHAKE128, energy build (LED off); lab supply 5.00 V on the 5 V input pin, board USB unplugged, 1 mA display steps; 27 Dec 2026
+# processor current = supply current - base current (processor in Stop mode: display 0.000 A); energy = 3.3 V (nominal VDD) x I x time
+clock_MHz,loop,supply_mA,base_mA,processor_mA,time_ms,energy_uJ
+16,Braeken 2020 (with storage),12,0,12,0.9891,39.2
+16,Gope and Hwang 2016,12,0,12,1.2958,51.3
+16,Li and Hu 2024 secp256r1,10,0,10,310.2102,10236.9
+16,Li and Hu 2024 secp192r1,10,0,10,158.178,5219.9
+16,empty loop,12,0,12,,
+16,waiting for a command,11,0,11,,
+72,Braeken 2020 (with storage),34,0,34,0.2789,31.3
+72,Gope and Hwang 2016,33,0,33,0.4014,43.7
+72,Li and Hu 2024 secp256r1,33,0,33,76.6071,8342.5
+72,Li and Hu 2024 secp192r1,32,0,32,40.2356,4248.9
+72,empty loop,35,0,35,,
+72,waiting for a command,29,0,29,,

@@ -1,0 +1,131 @@
+
+===== f103_c192-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 16.0002 MHz, difference +0.001 %
+device: OK lwauth 1 plat=stm32f103-maple hz=16000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20733 sd=0.0 min=20733 max=20733  |  ms mean=1.2958 max=1.2958  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15825 sd=0.0 min=15825 max=15825  |  ms mean=0.9891 max=0.9891  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2530849 sd=203.2 min=2530233 max=2531473  |  ms mean=158.1780 max=158.2171  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4960 sd=0.0 min=4960 max=4960  |  ms mean=0.3100 max=0.3100  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4960 sd=0.0 min=4960 max=4960  |  ms mean=0.3100 max=0.3100  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9049 sd=0.0 min=9049 max=9049  |  ms mean=0.5656 max=0.5656  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13156 sd=0.0 min=13156 max=13156  |  ms mean=0.8223 max=0.8223  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13306 sd=0.0 min=13306 max=13306  |  ms mean=0.8316 max=0.8316  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=1175067 sd=143.7 min=1174793 max=1175492  |  ms mean=73.4417 max=73.4682  |  stack max=644 B
+saved: results/f103_c192-Os_16mhz.csv
+
+===== f103_c256-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9998 MHz, difference -0.001 %
+device: OK lwauth 1 plat=stm32f103-maple hz=16000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20733 sd=0.0 min=20733 max=20733  |  ms mean=1.2958 max=1.2958  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15825 sd=0.0 min=15825 max=15825  |  ms mean=0.9891 max=0.9891  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=4963363 sd=339.5 min=4962457 max=4964241  |  ms mean=310.2102 max=310.2651  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4960 sd=0.0 min=4960 max=4960  |  ms mean=0.3100 max=0.3100  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4960 sd=0.0 min=4960 max=4960  |  ms mean=0.3100 max=0.3100  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9049 sd=0.0 min=9049 max=9049  |  ms mean=0.5656 max=0.5656  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13156 sd=0.0 min=13156 max=13156  |  ms mean=0.8223 max=0.8223  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13306 sd=0.0 min=13306 max=13306  |  ms mean=0.8316 max=0.8316  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=2341880 sd=234.9 min=2341461 max=2342382  |  ms mean=146.3675 max=146.3989  |  stack max=740 B
+saved: results/f103_c256-Os_16mhz.csv
+
+===== f103_c192-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9999 MHz, difference -0.001 %
+device: OK lwauth 1 plat=stm32f103-maple hz=16000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=19410 sd=0.0 min=19410 max=19410  |  ms mean=1.2131 max=1.2131  |  stack max=688 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15529 sd=0.0 min=15529 max=15529  |  ms mean=0.9706 max=0.9706  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2438248 sd=203.1 min=2437685 max=2438835  |  ms mean=152.3905 max=152.4272  |  stack max=1044 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4604 sd=0.0 min=4604 max=4604  |  ms mean=0.2878 max=0.2878  |  stack max=496 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4604 sd=0.0 min=4604 max=4604  |  ms mean=0.2878 max=0.2878  |  stack max=496 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8384 sd=0.0 min=8384 max=8384  |  ms mean=0.5240 max=0.5240  |  stack max=496 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=12184 sd=0.0 min=12184 max=12184  |  ms mean=0.7615 max=0.7615  |  stack max=496 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13277 sd=0.0 min=13277 max=13277  |  ms mean=0.8298 max=0.8298  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=1132483 sd=162.1 min=1132157 max=1132849  |  ms mean=70.7802 max=70.8031  |  stack max=708 B
+saved: results/f103_c192-O2_16mhz.csv
+
+===== f103_c256-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9997 MHz, difference -0.002 %
+device: OK lwauth 1 plat=stm32f103-maple hz=16000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=19410 sd=0.0 min=19410 max=19410  |  ms mean=1.2131 max=1.2131  |  stack max=688 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15529 sd=0.0 min=15529 max=15529  |  ms mean=0.9706 max=0.9706  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=4981332 sd=345.5 min=4980240 max=4982357  |  ms mean=311.3333 max=311.3973  |  stack max=1140 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4604 sd=0.0 min=4604 max=4604  |  ms mean=0.2878 max=0.2878  |  stack max=496 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4604 sd=0.0 min=4604 max=4604  |  ms mean=0.2878 max=0.2878  |  stack max=496 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8384 sd=0.0 min=8384 max=8384  |  ms mean=0.5240 max=0.5240  |  stack max=496 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=12184 sd=0.0 min=12184 max=12184  |  ms mean=0.7615 max=0.7615  |  stack max=496 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13277 sd=0.0 min=13277 max=13277  |  ms mean=0.8298 max=0.8298  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=2358292 sd=228.8 min=2357863 max=2358915  |  ms mean=147.3932 max=147.4322  |  stack max=756 B
+saved: results/f103_c256-O2_16mhz.csv
+
+===== f103_c192-Os_72mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 72.000 MHz, measured 71.9997 MHz, difference -0.000 %
+device: OK lwauth 1 plat=stm32f103-maple hz=72000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=28901 sd=0.0 min=28901 max=28901  |  ms mean=0.4014 max=0.4014  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=20083 sd=0.0 min=20083 max=20083  |  ms mean=0.2789 max=0.2789  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2896961 sd=192.8 min=2896400 max=2897560  |  ms mean=40.2356 max=40.2439  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=7063 sd=0.0 min=7063 max=7063  |  ms mean=0.0981 max=0.0981  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=6923 sd=0.0 min=6923 max=6923  |  ms mean=0.0962 max=0.0962  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=12779 sd=0.0 min=12779 max=12779  |  ms mean=0.1775 max=0.1775  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=18453 sd=0.0 min=18453 max=18453  |  ms mean=0.2563 max=0.2563  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15991 sd=0.0 min=15991 max=15991  |  ms mean=0.2221 max=0.2221  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=1331090 sd=150.6 min=1330777 max=1331451  |  ms mean=18.4874 max=18.4924  |  stack max=644 B
+saved: results/f103_c192-Os_72mhz.csv
+
+===== f103_c256-Os_72mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 72.000 MHz, measured 71.9986 MHz, difference -0.002 %
+device: OK lwauth 1 plat=stm32f103-maple hz=72000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=28903 sd=0.0 min=28903 max=28903  |  ms mean=0.4014 max=0.4014  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=20085 sd=0.0 min=20085 max=20085  |  ms mean=0.2790 max=0.2790  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=5515711 sd=321.6 min=5514825 max=5516604  |  ms mean=76.6071 max=76.6195  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=7064 sd=0.0 min=7064 max=7064  |  ms mean=0.0981 max=0.0981  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=6924 sd=0.0 min=6924 max=6924  |  ms mean=0.0962 max=0.0962  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=12780 sd=0.0 min=12780 max=12780  |  ms mean=0.1775 max=0.1775  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=18454 sd=0.0 min=18454 max=18454  |  ms mean=0.2563 max=0.2563  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15992 sd=0.0 min=15992 max=15992  |  ms mean=0.2221 max=0.2221  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=2582541 sd=231.3 min=2581940 max=2583053  |  ms mean=35.8686 max=35.8757  |  stack max=740 B
+saved: results/f103_c256-Os_72mhz.csv
+
+===== f103_c192-O2_72mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 72.000 MHz, measured 71.9965 MHz, difference -0.005 %
+device: OK lwauth 1 plat=stm32f103-maple hz=72000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=26801 sd=0.0 min=26801 max=26801  |  ms mean=0.3722 max=0.3722  |  stack max=688 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=19069 sd=0.0 min=19069 max=19069  |  ms mean=0.2648 max=0.2648  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2798170 sd=189.9 min=2797670 max=2798799  |  ms mean=38.8635 max=38.8722  |  stack max=1044 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=6421 sd=0.0 min=6421 max=6421  |  ms mean=0.0892 max=0.0892  |  stack max=496 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=6386 sd=0.0 min=6386 max=6386  |  ms mean=0.0887 max=0.0887  |  stack max=496 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=11726 sd=0.0 min=11726 max=11726  |  ms mean=0.1629 max=0.1629  |  stack max=496 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=17048 sd=0.0 min=17048 max=17048  |  ms mean=0.2368 max=0.2368  |  stack max=496 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15949 sd=0.0 min=15949 max=15949  |  ms mean=0.2215 max=0.2215  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=1285105 sd=128.1 min=1284828 max=1285385  |  ms mean=17.8487 max=17.8526  |  stack max=708 B
+saved: results/f103_c192-O2_72mhz.csv
+
+===== f103_c256-O2_72mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 72.000 MHz, measured 71.9998 MHz, difference -0.000 %
+device: OK lwauth 1 plat=stm32f103-maple hz=72000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=26801 sd=0.0 min=26801 max=26801  |  ms mean=0.3722 max=0.3722  |  stack max=688 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=19069 sd=0.0 min=19069 max=19069  |  ms mean=0.2648 max=0.2648  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=5557545 sd=320.6 min=5556590 max=5558474  |  ms mean=77.1881 max=77.2010  |  stack max=1140 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=6421 sd=0.0 min=6421 max=6421  |  ms mean=0.0892 max=0.0892  |  stack max=496 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=6386 sd=0.0 min=6386 max=6386  |  ms mean=0.0887 max=0.0887  |  stack max=496 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=11726 sd=0.0 min=11726 max=11726  |  ms mean=0.1629 max=0.1629  |  stack max=496 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=17048 sd=0.0 min=17048 max=17048  |  ms mean=0.2368 max=0.2368  |  stack max=496 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15949 sd=0.0 min=15949 max=15949  |  ms mean=0.2215 max=0.2215  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=2605207 sd=226.2 min=2604781 max=2605702  |  ms mean=36.1834 max=36.1903  |  stack max=756 B
+saved: results/f103_c256-O2_72mhz.csv
+
+failed: none
+exit 0

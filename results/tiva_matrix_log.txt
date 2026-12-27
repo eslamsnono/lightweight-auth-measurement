@@ -1,0 +1,131 @@
+
+===== tiva_c192-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 16.000 MHz, measured 15.9995 MHz, difference -0.003 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=16000000 osc=mosc schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20748 sd=0.0 min=20748 max=20748  |  ms mean=1.2968 max=1.2968  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15571 sd=0.0 min=15571 max=15571  |  ms mean=0.9732 max=0.9732  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1548647 sd=0.0 min=1548647 max=1548647  |  ms mean=96.7904 max=96.7904  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4984 sd=0.0 min=4984 max=4984  |  ms mean=0.3115 max=0.3115  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4949 sd=0.0 min=4949 max=4949  |  ms mean=0.3093 max=0.3093  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9136 sd=0.0 min=9136 max=9136  |  ms mean=0.5710 max=0.5710  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13290 sd=0.0 min=13290 max=13290  |  ms mean=0.8306 max=0.8306  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13086 sd=0.0 min=13086 max=13086  |  ms mean=0.8179 max=0.8179  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=683119 sd=0.0 min=683119 max=683119  |  ms mean=42.6949 max=42.6949  |  stack max=644 B
+saved: results/tiva_c192-Os_16mhz.csv
+
+===== tiva_c256-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 16.000 MHz, measured 15.9996 MHz, difference -0.002 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=16000000 osc=mosc schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20748 sd=0.0 min=20748 max=20748  |  ms mean=1.2968 max=1.2968  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15571 sd=0.0 min=15571 max=15571  |  ms mean=0.9732 max=0.9732  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2275134 sd=0.0 min=2275134 max=2275134  |  ms mean=142.1959 max=142.1959  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4984 sd=0.0 min=4984 max=4984  |  ms mean=0.3115 max=0.3115  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4949 sd=0.0 min=4949 max=4949  |  ms mean=0.3093 max=0.3093  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9136 sd=0.0 min=9136 max=9136  |  ms mean=0.5710 max=0.5710  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13290 sd=0.0 min=13290 max=13290  |  ms mean=0.8306 max=0.8306  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13086 sd=0.0 min=13086 max=13086  |  ms mean=0.8179 max=0.8179  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1004035 sd=0.0 min=1004035 max=1004035  |  ms mean=62.7522 max=62.7522  |  stack max=740 B
+saved: results/tiva_c256-Os_16mhz.csv
+
+===== tiva_c192-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 16.000 MHz, measured 15.9995 MHz, difference -0.003 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=16000000 osc=mosc schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=18828 sd=0.0 min=18828 max=18828  |  ms mean=1.1767 max=1.1767  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15265 sd=0.0 min=15265 max=15265  |  ms mean=0.9541 max=0.9541  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1429472 sd=0.0 min=1429472 max=1429472  |  ms mean=89.3420 max=89.3420  |  stack max=1036 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4493 sd=0.0 min=4493 max=4493  |  ms mean=0.2808 max=0.2808  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4458 sd=0.0 min=4458 max=4458  |  ms mean=0.2786 max=0.2786  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8206 sd=0.0 min=8206 max=8206  |  ms mean=0.5129 max=0.5129  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=11923 sd=0.0 min=11923 max=11923  |  ms mean=0.7452 max=0.7452  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13055 sd=0.0 min=13055 max=13055  |  ms mean=0.8159 max=0.8159  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=630499 sd=0.0 min=630499 max=630499  |  ms mean=39.4062 max=39.4062  |  stack max=708 B
+saved: results/tiva_c192-O2_16mhz.csv
+
+===== tiva_c256-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 16.000 MHz, measured 15.9997 MHz, difference -0.002 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=16000000 osc=mosc schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=18828 sd=0.0 min=18828 max=18828  |  ms mean=1.1767 max=1.1767  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=15265 sd=0.0 min=15265 max=15265  |  ms mean=0.9541 max=0.9541  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2247033 sd=0.0 min=2247033 max=2247033  |  ms mean=140.4396 max=140.4396  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4493 sd=0.0 min=4493 max=4493  |  ms mean=0.2808 max=0.2808  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4458 sd=0.0 min=4458 max=4458  |  ms mean=0.2786 max=0.2786  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8206 sd=0.0 min=8206 max=8206  |  ms mean=0.5129 max=0.5129  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=11923 sd=0.0 min=11923 max=11923  |  ms mean=0.7452 max=0.7452  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13055 sd=0.0 min=13055 max=13055  |  ms mean=0.8159 max=0.8159  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=994607 sd=0.0 min=994607 max=994607  |  ms mean=62.1629 max=62.1629  |  stack max=756 B
+saved: results/tiva_c256-O2_16mhz.csv
+
+===== tiva_c192-Os_80mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 80.000 MHz, measured 79.9977 MHz, difference -0.003 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=80000000 osc=mosc schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=23978 sd=0.0 min=23978 max=23978  |  ms mean=0.2997 max=0.2997  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17056 sd=0.0 min=17056 max=17056  |  ms mean=0.2132 max=0.2132  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1708214 sd=0.0 min=1708214 max=1708214  |  ms mean=21.3527 max=21.3527  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5774 sd=0.0 min=5774 max=5774  |  ms mean=0.0722 max=0.0722  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5704 sd=0.0 min=5704 max=5704  |  ms mean=0.0713 max=0.0713  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=10516 sd=0.0 min=10516 max=10516  |  ms mean=0.1315 max=0.1315  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=15246 sd=0.0 min=15246 max=15246  |  ms mean=0.1906 max=0.1906  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13804 sd=0.0 min=13804 max=13804  |  ms mean=0.1726 max=0.1726  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=751392 sd=0.0 min=751392 max=751392  |  ms mean=9.3924 max=9.3924  |  stack max=644 B
+saved: results/tiva_c192-Os_80mhz.csv
+
+===== tiva_c256-Os_80mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 80.000 MHz, measured 79.9990 MHz, difference -0.001 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=80000000 osc=mosc schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=23976 sd=0.0 min=23976 max=23976  |  ms mean=0.2997 max=0.2997  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17056 sd=0.0 min=17056 max=17056  |  ms mean=0.2132 max=0.2132  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2473530 sd=0.0 min=2473530 max=2473530  |  ms mean=30.9191 max=30.9191  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5774 sd=0.0 min=5774 max=5774  |  ms mean=0.0722 max=0.0722  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5704 sd=0.0 min=5704 max=5704  |  ms mean=0.0713 max=0.0713  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=10516 sd=0.0 min=10516 max=10516  |  ms mean=0.1315 max=0.1315  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=15246 sd=0.0 min=15246 max=15246  |  ms mean=0.1906 max=0.1906  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13804 sd=0.0 min=13804 max=13804  |  ms mean=0.1726 max=0.1726  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1089884 sd=0.0 min=1089884 max=1089884  |  ms mean=13.6235 max=13.6235  |  stack max=740 B
+saved: results/tiva_c256-Os_80mhz.csv
+
+===== tiva_c192-O2_80mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 80.000 MHz, measured 79.9982 MHz, difference -0.002 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=80000000 osc=mosc schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=22030 sd=0.0 min=22030 max=22030  |  ms mean=0.2754 max=0.2754  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=16624 sd=0.0 min=16624 max=16624  |  ms mean=0.2078 max=0.2078  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1588872 sd=0.0 min=1588872 max=1588872  |  ms mean=19.8609 max=19.8609  |  stack max=1036 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5296 sd=0.0 min=5296 max=5296  |  ms mean=0.0662 max=0.0662  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5226 sd=0.0 min=5226 max=5226  |  ms mean=0.0653 max=0.0653  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9602 sd=0.0 min=9602 max=9602  |  ms mean=0.1200 max=0.1200  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13900 sd=0.0 min=13900 max=13900  |  ms mean=0.1737 max=0.1737  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13756 sd=0.0 min=13756 max=13756  |  ms mean=0.1719 max=0.1719  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=695674 sd=0.0 min=695674 max=695674  |  ms mean=8.6959 max=8.6959  |  stack max=708 B
+saved: results/tiva_c192-O2_80mhz.csv
+
+===== tiva_c256-O2_80mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source mosc, nominal 80.000 MHz, measured 79.9978 MHz, difference -0.003 %
+device: OK lwauth 1 plat=ek-tm4c123gxl hz=80000000 osc=mosc schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=22032 sd=0.0 min=22032 max=22032  |  ms mean=0.2754 max=0.2754  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=16624 sd=0.0 min=16624 max=16624  |  ms mean=0.2078 max=0.2078  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2432696 sd=0.0 min=2432696 max=2432696  |  ms mean=30.4087 max=30.4087  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5294 sd=0.0 min=5294 max=5294  |  ms mean=0.0662 max=0.0662  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5224 sd=0.0 min=5224 max=5224  |  ms mean=0.0653 max=0.0653  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9600 sd=0.0 min=9600 max=9600  |  ms mean=0.1200 max=0.1200  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13898 sd=0.0 min=13898 max=13898  |  ms mean=0.1737 max=0.1737  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=13752 sd=0.0 min=13752 max=13752  |  ms mean=0.1719 max=0.1719  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1069504 sd=0.0 min=1069504 max=1069504  |  ms mean=13.3688 max=13.3688  |  stack max=756 B
+saved: results/tiva_c256-O2_80mhz.csv
+
+failed: none
+exit 0

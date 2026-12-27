@@ -1,0 +1,119 @@
+
+===== nano_gope-Os =====
+loaded and verified
+checks passed: 553, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9500 MHz, difference -0.312 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=g keccak=xkcp-avr8 bin=240 out=128 st=1 rep=1 ram=1357
+ Gope and Hwang 2016                n= 1000  cycles mean=694753 sd=21.1 min=694727 max=694770  |  ms mean=43.4221 max=43.4231  |  stack max=654 B
+   deepest stack from the top of the RAM: 711 of 1357 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=173090 sd=20.7 min=173062 max=173105  |  ms mean=10.8181 max=10.8191  |  stack max=481 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=173161 sd=20.3 min=173132 max=173175  |  ms mean=10.8226 max=10.8234  |  stack max=481 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=344188 sd=18.7 min=344177 max=344220  |  ms mean=21.5117 max=21.5138  |  stack max=481 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=515349 sd=13.0 min=515310 max=515353  |  ms mean=32.2093 max=32.2096  |  stack max=481 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143905 sd=12.4 min=143901 max=143944  |  ms mean=8.9941 max=8.9965  |  stack max=292 B
+saved: results/nano_gope-Os.csv
+
+===== nano_braeken-Os =====
+loaded and verified
+checks passed: 551, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9507 MHz, difference -0.308 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=b keccak=xkcp-avr8 bin=240 out=128 st=1 rep=1 ram=936
+ Braeken 2020 (with storage)        n= 1000  cycles mean=149737 sd=20.0 min=149722 max=149769  |  ms mean=9.3585 max=9.3606  |  stack max=306 B
+   deepest stack from the top of the RAM: 335 of 936 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=173090 sd=20.6 min=173062 max=173105  |  ms mean=10.8181 max=10.8191  |  stack max=481 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=173161 sd=20.2 min=173132 max=173175  |  ms mean=10.8226 max=10.8234  |  stack max=481 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=344185 sd=17.0 min=344177 max=344220  |  ms mean=21.5116 max=21.5138  |  stack max=481 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=515346 sd=15.8 min=515310 max=515353  |  ms mean=32.2091 max=32.2096  |  stack max=481 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143910 sd=17.6 min=143901 max=143944  |  ms mean=8.9944 max=8.9965  |  stack max=292 B
+saved: results/nano_braeken-Os.csv
+
+===== nano_lihu_c192-Os =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9502 MHz, difference -0.311 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=192 keccak=xkcp-avr8 bin=240 out=128 st=1 rep=0 ram=1248
+ Li and Hu 2024                     n=  100  cycles mean=42496387 sd=27.5 min=42496323 max=42496419  |  ms mean=2656.0242 max=2656.0262  |  stack max=873 B
+   deepest stack from the top of the RAM: 931 of 1248 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=173094 sd=19.2 min=173062 max=173107  |  ms mean=10.8184 max=10.8192  |  stack max=481 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=173162 sd=20.2 min=173132 max=173175  |  ms mean=10.8226 max=10.8234  |  stack max=481 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=344186 sd=17.6 min=344177 max=344220  |  ms mean=21.5116 max=21.5138  |  stack max=481 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=515351 sd=9.6 min=515310 max=515353  |  ms mean=32.2094 max=32.2096  |  stack max=481 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143916 sd=21.0 min=143901 max=143944  |  ms mean=8.9948 max=8.9965  |  stack max=292 B
+ point multiplication, 192 bits     n=   20  cycles mean=19817842 sd=21.9 min=19817818 max=19817865  |  ms mean=1238.6151 max=1238.6166  |  stack max=566 B
+saved: results/nano_lihu_c192-Os.csv
+
+===== nano_lihu_c256-Os =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9502 MHz, difference -0.311 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=256 keccak=xkcp-avr8 bin=240 out=128 st=1 rep=0 ram=1160
+ Li and Hu 2024                     n=  100  cycles mean=90704090 sd=26.1 min=90704044 max=90704137  |  ms mean=5669.0056 max=5669.0086  |  stack max=1013 B
+   deepest stack from the top of the RAM: 1071 of 1160 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=173092 sd=20.2 min=173062 max=173105  |  ms mean=10.8183 max=10.8191  |  stack max=481 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=173160 sd=21.0 min=173132 max=173175  |  ms mean=10.8225 max=10.8234  |  stack max=481 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=344188 sd=19.1 min=344177 max=344220  |  ms mean=21.5117 max=21.5138  |  stack max=481 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=515344 sd=17.6 min=515310 max=515353  |  ms mean=32.2090 max=32.2096  |  stack max=481 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143907 sd=15.8 min=143901 max=143944  |  ms mean=8.9942 max=8.9965  |  stack max=292 B
+ point multiplication, 256 bits     n=   20  cycles mean=43449351 sd=1.8 min=43449349 max=43449355  |  ms mean=2715.5844 max=2715.5847  |  stack max=658 B
+saved: results/nano_lihu_c256-Os.csv
+
+===== nano_gope-O2 =====
+loaded and verified
+checks passed: 553, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9500 MHz, difference -0.312 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=g keccak=xkcp-avr8 bin=240 out=128 st=1 rep=1 ram=1357
+ Gope and Hwang 2016                n= 1000  cycles mean=681959 sd=21.0 min=681942 max=681985  |  ms mean=42.6224 max=42.6241  |  stack max=655 B
+   deepest stack from the top of the RAM: 721 of 1357 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=169936 sd=21.1 min=169910 max=169953  |  ms mean=10.6210 max=10.6221  |  stack max=482 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=170005 sd=21.3 min=169980 max=170023  |  ms mean=10.6253 max=10.6264  |  stack max=482 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=337960 sd=14.0 min=337955 max=337998  |  ms mean=21.1225 max=21.1249  |  stack max=482 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=506007 sd=20.0 min=505977 max=506020  |  ms mean=31.6254 max=31.6262  |  stack max=482 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143886 sd=15.4 min=143880 max=143923  |  ms mean=8.9929 max=8.9952  |  stack max=292 B
+saved: results/nano_gope-O2.csv
+
+===== nano_braeken-O2 =====
+loaded and verified
+checks passed: 551, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9499 MHz, difference -0.313 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=b keccak=xkcp-avr8 bin=240 out=128 st=1 rep=1 ram=936
+ Braeken 2020 (with storage)        n= 1000  cycles mean=149576 sd=19.4 min=149563 max=149610  |  ms mean=9.3485 max=9.3506  |  stack max=306 B
+   deepest stack from the top of the RAM: 344 of 936 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=169936 sd=21.2 min=169910 max=169953  |  ms mean=10.6210 max=10.6221  |  stack max=482 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=169999 sd=21.5 min=169980 max=170023  |  ms mean=10.6249 max=10.6264  |  stack max=482 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=337961 sd=15.4 min=337955 max=337998  |  ms mean=21.1226 max=21.1249  |  stack max=482 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=506009 sd=18.7 min=505977 max=506020  |  ms mean=31.6256 max=31.6262  |  stack max=482 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143888 sd=17.0 min=143880 max=143923  |  ms mean=8.9930 max=8.9952  |  stack max=292 B
+saved: results/nano_braeken-O2.csv
+
+===== nano_lihu_c192-O2 =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9496 MHz, difference -0.315 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=192 keccak=xkcp-avr8 bin=240 out=128 st=1 rep=0 ram=1248
+ Li and Hu 2024                     n=  100  cycles mean=41984894 sd=26.2 min=41984865 max=41984957  |  ms mean=2624.0559 max=2624.0598  |  stack max=934 B
+   deepest stack from the top of the RAM: 995 of 1248 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=169936 sd=21.0 min=169908 max=169951  |  ms mean=10.6210 max=10.6219  |  stack max=482 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=170004 sd=21.6 min=169978 max=170021  |  ms mean=10.6252 max=10.6263  |  stack max=482 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=337959 sd=15.8 min=337953 max=337996  |  ms mean=21.1225 max=21.1247  |  stack max=482 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=506005 sd=20.2 min=505975 max=506018  |  ms mean=31.6253 max=31.6261  |  stack max=482 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143886 sd=15.8 min=143880 max=143923  |  ms mean=8.9929 max=8.9952  |  stack max=292 B
+ point multiplication, 192 bits     n=   20  cycles mean=19611714 sd=19.8 min=19611701 max=19611751  |  ms mean=1225.7321 max=1225.7344  |  stack max=627 B
+saved: results/nano_lihu_c192-O2.csv
+
+===== nano_lihu_c256-O2 =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9494 MHz, difference -0.316 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=256 keccak=xkcp-avr8 bin=240 out=128 st=1 rep=0 ram=1160
+ Li and Hu 2024                     n=  100  cycles mean=89884573 sd=27.8 min=89884503 max=89884600  |  ms mean=5617.7858 max=5617.7875  |  stack max=1083 B
+   deepest stack from the top of the RAM: 1144 of 1160 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=169932 sd=21.9 min=169908 max=169951  |  ms mean=10.6207 max=10.6219  |  stack max=482 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=170006 sd=21.0 min=169978 max=170021  |  ms mean=10.6254 max=10.6263  |  stack max=482 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=337964 sd=19.1 min=337953 max=337996  |  ms mean=21.1227 max=21.1247  |  stack max=482 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=506003 sd=21.0 min=505975 max=506018  |  ms mean=31.6252 max=31.6261  |  stack max=482 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143891 sd=19.1 min=143880 max=143923  |  ms mean=8.9932 max=8.9952  |  stack max=292 B
+ point multiplication, 256 bits     n=   20  cycles mean=43115090 sd=14.0 min=43115049 max=43115097  |  ms mean=2694.6931 max=2694.6936  |  stack max=728 B
+saved: results/nano_lihu_c256-O2.csv
+
+failed: none
+exit 0

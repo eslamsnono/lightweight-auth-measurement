@@ -1,0 +1,105 @@
+
+===== nano_gope-Os_shauecc =====
+loaded and verified
+checks passed: 553, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9498 MHz, difference -0.314 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=g keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=1 ram=1357
+ Gope and Hwang 2016                n= 1000  cycles mean=420831 sd=21.2 min=420813 max=420856  |  ms mean=26.3019 max=26.3035  |  stack max=745 B
+   deepest stack from the top of the RAM: 802 of 1357 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=106540 sd=21.0 min=106513 max=106556  |  ms mean=6.6587 max=6.6597  |  stack max=435 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=103806 sd=21.5 min=103783 max=103826  |  ms mean=6.4879 max=6.4891  |  stack max=435 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=209859 sd=18.2 min=209849 max=209892  |  ms mean=13.1162 max=13.1182  |  stack max=435 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=311925 sd=19.4 min=311894 max=311937  |  ms mean=19.4953 max=19.4961  |  stack max=435 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143909 sd=17.0 min=143901 max=143944  |  ms mean=8.9943 max=8.9965  |  stack max=292 B
+saved: results/nano_gope-Os_shauecc.csv
+
+===== nano_lihu_c192-Os_shauecc =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9501 MHz, difference -0.312 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=192 keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=0 ram=1248
+ Li and Hu 2024                     n=  100  cycles mean=41671719 sd=30.6 min=41671675 max=41671768  |  ms mean=2604.4824 max=2604.4855  |  stack max=1010 B
+   deepest stack from the top of the RAM: 1068 of 1248 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=106539 sd=21.6 min=106513 max=106556  |  ms mean=6.6587 max=6.6597  |  stack max=435 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=103809 sd=21.6 min=103783 max=103826  |  ms mean=6.4881 max=6.4891  |  stack max=435 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=209858 sd=17.6 min=209849 max=209892  |  ms mean=13.1161 max=13.1182  |  stack max=435 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=311928 sd=17.6 min=311894 max=311937  |  ms mean=19.4955 max=19.4961  |  stack max=435 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143905 sd=13.2 min=143901 max=143944  |  ms mean=8.9941 max=8.9965  |  stack max=292 B
+ point multiplication, 192 bits     n=   20  cycles mean=19817838 sd=22.2 min=19817818 max=19817867  |  ms mean=1238.6149 max=1238.6167  |  stack max=566 B
+saved: results/nano_lihu_c192-Os_shauecc.csv
+
+===== nano_lihu_c256-Os_shauecc =====
+loaded and verified
+AuthError: ER rc=2 c=3884336123 s=1160 b=58
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=256 keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=0 ram=1160
+ hashes: SHA-256 and SHAKE128 compared with hashlib for 135 lengths
+Traceback (most recent call last):
+  File "gateway\lwgw.py", line 652, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "gateway\lwgw.py", line 646, in main
+    return {"test": cmd_test, "measure": cmd_measure, "loop": cmd_loop}[args.action](link, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "gateway\lwgw.py", line 512, in cmd_test
+    test_lihu(link, ck, rnd, min(args.runs, 10), curve)
+  File "gateway\lwgw.py", line 472, in test_lihu
+    ssk, _ = sv.run(link)
+             ^^^^^^^^^^^^
+  File "gateway\lwgw.py", line 320, in run
+    raise AuthError(r2.raw)
+AuthError: ER rc=2 c=3884336123 s=1160 b=58
+
+
+===== nano_gope-O2_shauecc =====
+loaded and verified
+checks passed: 553, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9505 MHz, difference -0.309 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=g keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=1 ram=1357
+ Gope and Hwang 2016                n= 1000  cycles mean=358891 sd=21.5 min=358871 max=358914  |  ms mean=22.4307 max=22.4321  |  stack max=752 B
+   deepest stack from the top of the RAM: 818 of 1357 free bytes
+ SHA-256, 16 bytes                  n=  100  cycles mean=91089 sd=21.0 min=91073 max=91116  |  ms mean=5.6931 max=5.6947  |  stack max=442 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=88323 sd=20.7 min=88308 max=88351  |  ms mean=5.5202 max=5.5219  |  stack max=442 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=178938 sd=19.6 min=178907 max=178950  |  ms mean=11.1836 max=11.1844  |  stack max=442 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=265524 sd=9.4 min=265522 max=265565  |  ms mean=16.5953 max=16.5978  |  stack max=442 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=143889 sd=17.3 min=143880 max=143923  |  ms mean=8.9930 max=8.9952  |  stack max=292 B
+saved: results/nano_gope-O2_shauecc.csv
+
+===== nano_lihu_c192-O2_shauecc =====
+loaded and verified
+checks passed: 550, failed: 0
+clock check: source ext, nominal 16.000 MHz, measured 15.9497 MHz, difference -0.314 %
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=192 keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=0 ram=1248
+ Li and Hu 2024                     n=  100  cycles mean=41012910 sd=22.4 min=41012870 max=41012964  |  ms mean=2563.3068 max=2563.3102  |  stack max=1071 B
+   deepest stack from the top of the RAM: 1132 of 1248 free bytes
+ SHA-256, 16 bytes                  n=   20  cycles mean=91095 sd=21.9 min=91071 max=91114  |  ms mean=5.6934 max=5.6946  |  stack max=442 B
+ SHA-256, 51 bytes                  n=   20  cycles mean=88312 sd=15.8 min=88306 max=88349  |  ms mean=5.5195 max=5.5218  |  stack max=442 B
+ SHA-256, 64 bytes                  n=   20  cycles mean=178939 sd=17.6 min=178905 max=178948  |  ms mean=11.1837 max=11.1843  |  stack max=442 B
+ SHA-256, 128 bytes                 n=   20  cycles mean=265522 sd=9.6 min=265520 max=265563  |  ms mean=16.5951 max=16.5977  |  stack max=442 B
+ SHAKE128, 64 in, 128 out           n=   20  cycles mean=143891 sd=19.1 min=143880 max=143923  |  ms mean=8.9932 max=8.9952  |  stack max=292 B
+ point multiplication, 192 bits     n=   20  cycles mean=19611710 sd=15.9 min=19611701 max=19611749  |  ms mean=1225.7319 max=1225.7343  |  stack max=627 B
+saved: results/nano_lihu_c192-O2_shauecc.csv
+
+===== nano_lihu_c256-O2_shauecc =====
+loaded and verified
+AuthError: ER rc=2 c=3954566600 s=1160 b=61
+device: OK lwauth 1 plat=arduino-nano hz=16000000 osc=ext schemes=l curve=256 keccak=xkcp-avr8 sha=uecc bin=240 out=128 st=1 rep=0 ram=1160
+ hashes: SHA-256 and SHAKE128 compared with hashlib for 135 lengths
+Traceback (most recent call last):
+  File "gateway\lwgw.py", line 652, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "gateway\lwgw.py", line 646, in main
+    return {"test": cmd_test, "measure": cmd_measure, "loop": cmd_loop}[args.action](link, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "gateway\lwgw.py", line 512, in cmd_test
+    test_lihu(link, ck, rnd, min(args.runs, 10), curve)
+  File "gateway\lwgw.py", line 472, in test_lihu
+    ssk, _ = sv.run(link)
+             ^^^^^^^^^^^^
+  File "gateway\lwgw.py", line 320, in run
+    raise AuthError(r2.raw)
+AuthError: ER rc=2 c=3954566600 s=1160 b=61
+
+
+failed: ['nano_lihu_c256-Os_shauecc (test)', 'nano_lihu_c256-O2_shauecc (test)']
+exit 1

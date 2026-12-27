@@ -1,0 +1,28 @@
+# flash = text + data, static RAM = data + bss, from the size tool on each firmware file (bytes)
+board,opt,firmware,flash,static_ram
+NUCLEO-F446RE,-Os,base (no scheme),2768,1104
+NUCLEO-F446RE,-Os,Gope and Hwang,4840,1176
+NUCLEO-F446RE,-Os,"Braeken, with storage",14932,1320
+NUCLEO-F446RE,-Os,"Li and Hu, secp192r1",10844,1384
+NUCLEO-F446RE,-Os,"Li and Hu, secp256r1",11756,1432
+NUCLEO-F446RE,-Os,"all schemes + self-test, secp192r1",24340,3120
+NUCLEO-F446RE,-Os,"all schemes + self-test, secp256r1",25212,3296
+Arduino Nano (ATmega328P),-Os,base (no scheme),2886,397
+Arduino Nano (ATmega328P),-Os,Gope and Hwang,8118,469
+Arduino Nano (ATmega328P),-Os,"Braeken, with storage",7542,610
+Arduino Nano (ATmega328P),-Os,"Li and Hu, secp192r1",17138,796
+Arduino Nano (ATmega328P),-Os,"Li and Hu, secp256r1",17798,884
+TI EK-TM4C123GXL,-Os,base (no scheme),2940,1104
+TI EK-TM4C123GXL,-Os,Gope and Hwang,5012,1176
+TI EK-TM4C123GXL,-Os,"Braeken, with storage",15100,1320
+TI EK-TM4C123GXL,-Os,"Li and Hu, secp192r1",11020,1384
+TI EK-TM4C123GXL,-Os,"Li and Hu, secp256r1",11932,1432
+TI EK-TM4C123GXL,-Os,"all schemes + self-test, secp192r1",24508,3120
+TI EK-TM4C123GXL,-Os,"all schemes + self-test, secp256r1",25380,3296
+STM32F103 Maple,-Os,base (no scheme),2688,1108
+STM32F103 Maple,-Os,Gope and Hwang,4768,1180
+STM32F103 Maple,-Os,"Braeken, with storage",14784,1324
+STM32F103 Maple,-Os,"Li and Hu, secp192r1",11056,1388
+STM32F103 Maple,-Os,"Li and Hu, secp256r1",12884,1436
+STM32F103 Maple,-Os,"all schemes + self-test, secp192r1",24448,3124
+STM32F103 Maple,-Os,"all schemes + self-test, secp256r1",26344,3300

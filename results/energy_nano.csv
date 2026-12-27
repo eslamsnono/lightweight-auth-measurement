@@ -1,0 +1,7 @@
+# Arduino Nano, -Os, plain C SHA-256, 16 MHz nominal; supply display 4.99 V, 1 mA steps; 27 Dec 2026
+# processor current = running current - sleep current (6 mA); energy = V x I x time
+scheme,running_mA,sleep_mA,processor_mA,volt,cycles,time_ms,energy_mJ
+Braeken 2020 (with storage),23,6,17,4.99,149737,9.36,0.79
+Gope and Hwang 2016,21,6,15,4.99,694753,43.42,3.25
+Li and Hu 2024 secp192r1,23,6,17,4.99,42496387,2656.02,225.31
+Li and Hu 2024 secp256r1,23,6,17,4.99,90704090,5669.01,480.90

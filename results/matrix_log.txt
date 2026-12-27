@@ -1,0 +1,130 @@
+
+===== f446re_c192-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9994 MHz, difference -0.004 %
+device: OK lwauth 1 plat=nucleo-f446re hz=16000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=22396 sd=0.0 min=22396 max=22396  |  ms mean=1.3998 max=1.3998  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17182 sd=0.0 min=17182 max=17182  |  ms mean=1.0739 max=1.0739  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1683333 sd=0.0 min=1683333 max=1683333  |  ms mean=105.2083 max=105.2083  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5352 sd=0.0 min=5352 max=5352  |  ms mean=0.3345 max=0.3345  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5352 sd=0.0 min=5352 max=5352  |  ms mean=0.3345 max=0.3345  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9754 sd=0.0 min=9754 max=9754  |  ms mean=0.6096 max=0.6096  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=14176 sd=0.0 min=14176 max=14176  |  ms mean=0.8860 max=0.8860  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=14658 sd=0.0 min=14658 max=14658  |  ms mean=0.9161 max=0.9161  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=744528 sd=0.0 min=744528 max=744528  |  ms mean=46.5330 max=46.5330  |  stack max=644 B
+saved: results/f446re_c192-Os_16mhz.csv
+
+===== f446re_c256-Os_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9987 MHz, difference -0.008 %
+device: OK lwauth 1 plat=nucleo-f446re hz=16000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=22396 sd=0.0 min=22396 max=22396  |  ms mean=1.3998 max=1.3998  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17182 sd=0.0 min=17182 max=17182  |  ms mean=1.0739 max=1.0739  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2495528 sd=0.0 min=2495528 max=2495528  |  ms mean=155.9705 max=155.9705  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5352 sd=0.0 min=5352 max=5352  |  ms mean=0.3345 max=0.3345  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5352 sd=0.0 min=5352 max=5352  |  ms mean=0.3345 max=0.3345  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9754 sd=0.0 min=9754 max=9754  |  ms mean=0.6096 max=0.6096  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=14176 sd=0.0 min=14176 max=14176  |  ms mean=0.8860 max=0.8860  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=14658 sd=0.0 min=14658 max=14658  |  ms mean=0.9161 max=0.9161  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1105891 sd=0.0 min=1105891 max=1105891  |  ms mean=69.1182 max=69.1182  |  stack max=740 B
+saved: results/f446re_c256-Os_16mhz.csv
+
+===== f446re_c192-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9991 MHz, difference -0.006 %
+device: OK lwauth 1 plat=nucleo-f446re hz=16000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20317 sd=0.0 min=20317 max=20317  |  ms mean=1.2698 max=1.2698  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=16869 sd=0.0 min=16869 max=16869  |  ms mean=1.0543 max=1.0543  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1555350 sd=0.0 min=1555350 max=1555350  |  ms mean=97.2094 max=97.2094  |  stack max=1036 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4810 sd=0.0 min=4810 max=4810  |  ms mean=0.3006 max=0.3006  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4810 sd=0.0 min=4810 max=4810  |  ms mean=0.3006 max=0.3006  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8760 sd=0.0 min=8760 max=8760  |  ms mean=0.5475 max=0.5475  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=12732 sd=0.0 min=12732 max=12732  |  ms mean=0.7957 max=0.7957  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=14618 sd=0.0 min=14618 max=14618  |  ms mean=0.9136 max=0.9136  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=687775 sd=0.0 min=687775 max=687775  |  ms mean=42.9859 max=42.9859  |  stack max=708 B
+saved: results/f446re_c192-O2_16mhz.csv
+
+===== f446re_c256-O2_16mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 16.000 MHz, measured 15.9992 MHz, difference -0.005 %
+device: OK lwauth 1 plat=nucleo-f446re hz=16000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20317 sd=0.0 min=20317 max=20317  |  ms mean=1.2698 max=1.2698  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=16869 sd=0.0 min=16869 max=16869  |  ms mean=1.0543 max=1.0543  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2467325 sd=0.0 min=2467325 max=2467325  |  ms mean=154.2078 max=154.2078  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4810 sd=0.0 min=4810 max=4810  |  ms mean=0.3006 max=0.3006  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4810 sd=0.0 min=4810 max=4810  |  ms mean=0.3006 max=0.3006  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=8760 sd=0.0 min=8760 max=8760  |  ms mean=0.5475 max=0.5475  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=12732 sd=0.0 min=12732 max=12732  |  ms mean=0.7957 max=0.7957  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=14618 sd=0.0 min=14618 max=14618  |  ms mean=0.9136 max=0.9136  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1096665 sd=0.0 min=1096665 max=1096665  |  ms mean=68.5416 max=68.5416  |  stack max=756 B
+saved: results/f446re_c256-O2_16mhz.csv
+
+===== f446re_c192-Os_180mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 180.000 MHz, measured 179.9946 MHz, difference -0.003 %
+device: OK lwauth 1 plat=nucleo-f446re hz=180000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=23016 sd=0.0 min=23016 max=23016  |  ms mean=0.1279 max=0.1279  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=18304 sd=0.0 min=18304 max=18304  |  ms mean=0.1017 max=0.1017  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1686760 sd=0.0 min=1686760 max=1686760  |  ms mean=9.3709 max=9.3709  |  stack max=988 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5552 sd=0.0 min=5552 max=5552  |  ms mean=0.0308 max=0.0308  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5552 sd=0.0 min=5552 max=5552  |  ms mean=0.0308 max=0.0308  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=10044 sd=0.0 min=10044 max=10044  |  ms mean=0.0558 max=0.0558  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=14556 sd=0.0 min=14556 max=14556  |  ms mean=0.0809 max=0.0809  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15668 sd=0.0 min=15668 max=15668  |  ms mean=0.0870 max=0.0870  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=745546 sd=0.0 min=745546 max=745546  |  ms mean=4.1419 max=4.1419  |  stack max=644 B
+saved: results/f446re_c192-Os_180mhz.csv
+
+===== f446re_c256-Os_180mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 180.000 MHz, measured 179.9966 MHz, difference -0.002 %
+device: OK lwauth 1 plat=nucleo-f446re hz=180000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=23020 sd=0.0 min=23020 max=23020  |  ms mean=0.1279 max=0.1279  |  stack max=676 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=18308 sd=0.0 min=18308 max=18308  |  ms mean=0.1017 max=0.1017  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2499542 sd=0.0 min=2499542 max=2499542  |  ms mean=13.8863 max=13.8863  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=5552 sd=0.0 min=5552 max=5552  |  ms mean=0.0308 max=0.0308  |  stack max=476 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=5552 sd=0.0 min=5552 max=5552  |  ms mean=0.0308 max=0.0308  |  stack max=476 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=10044 sd=0.0 min=10044 max=10044  |  ms mean=0.0558 max=0.0558  |  stack max=476 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=14556 sd=0.0 min=14556 max=14556  |  ms mean=0.0809 max=0.0809  |  stack max=476 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15672 sd=0.0 min=15672 max=15672  |  ms mean=0.0871 max=0.0871  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1107254 sd=0.0 min=1107254 max=1107254  |  ms mean=6.1514 max=6.1514  |  stack max=740 B
+saved: results/f446re_c256-Os_180mhz.csv
+
+===== f446re_c192-O2_180mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 180.000 MHz, measured 179.9850 MHz, difference -0.008 %
+device: OK lwauth 1 plat=nucleo-f446re hz=180000000 osc=hse schemes=gbl curve=192 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20886 sd=0.0 min=20886 max=20886  |  ms mean=0.1160 max=0.1160  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17958 sd=0.0 min=17958 max=17958  |  ms mean=0.0998 max=0.0998  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=1558562 sd=0.1 min=1558560 max=1558562  |  ms mean=8.6587 max=8.6587  |  stack max=1036 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4989 sd=0.0 min=4989 max=4989  |  ms mean=0.0277 max=0.0277  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4989 sd=0.0 min=4989 max=4989  |  ms mean=0.0277 max=0.0277  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9011 sd=0.0 min=9011 max=9011  |  ms mean=0.0501 max=0.0501  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13077 sd=0.0 min=13077 max=13077  |  ms mean=0.0727 max=0.0727  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15609 sd=0.0 min=15609 max=15609  |  ms mean=0.0867 max=0.0867  |  stack max=296 B
+ point multiplication, 192 bits     n=  100  cycles mean=688682 sd=0.0 min=688682 max=688682  |  ms mean=3.8260 max=3.8260  |  stack max=708 B
+saved: results/f446re_c192-O2_180mhz.csv
+
+===== f446re_c256-O2_180mhz =====
+loaded and verified
+checks passed: 715, failed: 0
+clock check: source hse, nominal 180.000 MHz, measured 179.9853 MHz, difference -0.008 %
+device: OK lwauth 1 plat=nucleo-f446re hz=180000000 osc=hse schemes=gbl curve=256 keccak=xkcp-armv7m
+ Gope and Hwang 2016                n= 1000  cycles mean=20900 sd=0.0 min=20900 max=20900  |  ms mean=0.1161 max=0.1161  |  stack max=696 B
+ Braeken 2020 (with storage)        n= 1000  cycles mean=17956 sd=0.0 min=17956 max=17956  |  ms mean=0.0998 max=0.0998  |  stack max=312 B
+ Li and Hu 2024                     n= 1000  cycles mean=2470960 sd=0.0 min=2470960 max=2470960  |  ms mean=13.7276 max=13.7276  |  stack max=1132 B
+ SHA-256, 16 bytes                  n=  100  cycles mean=4996 sd=0.0 min=4996 max=4996  |  ms mean=0.0278 max=0.0278  |  stack max=504 B
+ SHA-256, 51 bytes                  n=  100  cycles mean=4996 sd=0.0 min=4996 max=4996  |  ms mean=0.0278 max=0.0278  |  stack max=504 B
+ SHA-256, 64 bytes                  n=  100  cycles mean=9018 sd=0.0 min=9018 max=9018  |  ms mean=0.0501 max=0.0501  |  stack max=504 B
+ SHA-256, 128 bytes                 n=  100  cycles mean=13084 sd=0.0 min=13084 max=13084  |  ms mean=0.0727 max=0.0727  |  stack max=504 B
+ SHAKE128, 64 in, 128 out           n=  100  cycles mean=15609 sd=0.0 min=15609 max=15609  |  ms mean=0.0867 max=0.0867  |  stack max=296 B
+ point multiplication, 256 bits     n=  100  cycles mean=1097849 sd=0.0 min=1097849 max=1097849  |  ms mean=6.0992 max=6.0992  |  stack max=756 B
+saved: results/f446re_c256-O2_180mhz.csv
+
+failed: none

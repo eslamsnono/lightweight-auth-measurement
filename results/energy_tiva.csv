@@ -1,0 +1,15 @@
+# TI EK-TM4C123GXL, -Os, crystal clock, XKCP SHAKE128; lab supply 5.01 V on J3 pin 1 (VBUS), POWER SELECT on Device, 1 mA display steps; 27 Dec 2026
+# processor current = supply current - base current (VDD jumper removed); energy = 3.3 V (nominal VDD) x I x time
+clock_MHz,loop,supply_mA,base_mA,processor_mA,time_ms,energy_uJ
+16,Braeken 2020 (with storage),39,27,12,0.9732,38.5
+16,Gope and Hwang 2016,39,27,12,1.2968,51.4
+16,Li and Hu 2024 secp256r1,38,27,11,142.1959,5161.7
+16,Li and Hu 2024 secp192r1,39,27,12,96.7904,3832.9
+16,empty loop,40,27,13,,
+16,waiting for a command,37.5,27,10.5,,
+80,Braeken 2020 (with storage),53,27,26,0.2132,18.3
+80,Gope and Hwang 2016,53,27,26,0.2997,25.7
+80,Li and Hu 2024 secp256r1,53,27,26,30.9191,2652.9
+80,Li and Hu 2024 secp192r1,53,27,26,21.3527,1832.1
+80,empty loop,53,27,26,,
+80,waiting for a command,45,27,18,,
