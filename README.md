@@ -118,9 +118,11 @@ The serial port names are examples. Each series first runs the self-tests and co
 the clock of the board with the clock of the PC.
 
 **Energy.** A command starts an endless loop of one scheme, and the supply current is read
-from a laboratory power supply. The energy of one run is the supply voltage times the
-processor current times the run time, where the processor current is the reading during
-the loop minus the base reading of the board. The readings are in `results/energy_*.csv`.
+from a laboratory power supply. The energy of one run is the supply voltage of the
+processor times the processor current times the run time. The supply voltage of the
+processor is 3.3 V on the three Arm boards and the measured 4.99 V on the Arduino Nano.
+The processor current is the reading during the loop minus the base reading of the board.
+The readings are in `results/energy_*.csv`.
 
 ## Results
 
